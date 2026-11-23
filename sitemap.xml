@@ -84,4 +84,46 @@
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://courseworq.com/pt/acompanhamento-de-facilitadores/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://courseworq.com/acompanamiento-a-facilitadores/"/>
   </url>
+  <url>
+    <loc>https://courseworq.com/que-es-learning-experience-design/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://courseworq.com/que-es-learning-experience-design/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://courseworq.com/en/what-is-learning-experience-design/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://courseworq.com/pt/o-que-e-learning-experience-design/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://courseworq.com/que-es-learning-experience-design/"/>
+  </url>
+  <url>
+    <loc>https://courseworq.com/en/what-is-learning-experience-design/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://courseworq.com/que-es-learning-experience-design/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://courseworq.com/en/what-is-learning-experience-design/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://courseworq.com/pt/o-que-e-learning-experience-design/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://courseworq.com/que-es-learning-experience-design/"/>
+  </url>
+  <url>
+    <loc>https://courseworq.com/pt/o-que-e-learning-experience-design/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://courseworq.com/que-es-learning-experience-design/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://courseworq.com/en/what-is-learning-experience-design/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://courseworq.com/pt/o-que-e-learning-experience-design/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://courseworq.com/que-es-learning-experience-design/"/>
+  </url>
+  <url>
+    <loc>https://courseworq.com/session-design-canvas/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://courseworq.com/session-design-canvas/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://courseworq.com/en/session-design-canvas/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://courseworq.com/pt/session-design-canvas/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://courseworq.com/session-design-canvas/"/>
+  </url>
+  <url>
+    <loc>https://courseworq.com/en/session-design-canvas/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://courseworq.com/session-design-canvas/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://courseworq.com/en/session-design-canvas/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://courseworq.com/pt/session-design-canvas/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://courseworq.com/session-design-canvas/"/>
+  </url>
+  <url>
+    <loc>https://courseworq.com/pt/session-design-canvas/</loc>
+    <xhtml:link rel="alternate" hreflang="es" href="https://courseworq.com/session-design-canvas/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://courseworq.com/en/session-design-canvas/"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://courseworq.com/pt/session-design-canvas/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://courseworq.com/session-design-canvas/"/>
+  </url>
 </urlset>
