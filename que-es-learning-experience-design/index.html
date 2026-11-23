@@ -403,7 +403,6 @@ h2{font-family:var(--f-display); font-weight:400; font-size:var(--step-3); line-
 .about{display:grid; grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr); gap:clamp(36px, 6vw, 80px); align-items:center}
 @media (max-width:860px){ .about{grid-template-columns:minmax(0,1fr)} }
 .about-copy{min-width:0}
-.about-p{color:var(--ink-soft); max-width:38em; margin-top:14px}
 .about-facts{list-style:none; margin:30px 0 0; padding:0; display:grid; grid-template-columns:repeat(3, minmax(0,1fr)); gap:18px}
 .about-facts li{display:grid; gap:4px; align-content:start; padding-top:12px; border-top:3px solid var(--c); min-width:0}
 .about-facts li:nth-child(1){--c:var(--blue)} .about-facts li:nth-child(2){--c:var(--gold)} .about-facts li:nth-child(3){--c:var(--red)}
@@ -418,12 +417,30 @@ h2{font-family:var(--f-display); font-weight:400; font-size:var(--step-3); line-
 .about-art::before{content:""; position:absolute; inset:0; z-index:-1; background:var(--blob-blue); border-radius:52% 48% 44% 56% / 46% 56% 44% 54%; transform:rotate(-5deg)}
 .about-art::after{content:""; position:absolute; z-index:-1; width:9%; aspect-ratio:1; border-radius:50%; background:var(--gold); right:2%; top:4%}
 .about-art img{display:block; width:100%; height:auto}
-.proof{display:grid; grid-template-columns:88px minmax(0,1fr); gap:16px; align-items:center; width:100%; max-width:400px; padding:18px 18px 16px; background:var(--paper); color:#0D0D3C; border-radius:3px; box-shadow:var(--shadow); transform:rotate(-1deg)}
-.proof img{width:88px; height:auto; display:block}
-.proof-k{font-size:.6875rem; font-weight:600; letter-spacing:.1em; text-transform:uppercase; color:#2B5BD1}
-.proof-t{font-weight:600; line-height:1.3; margin-top:4px}
-.proof-d{font-size:.8125rem; color:#4B4D72; margin-top:2px}
-.proof a{display:inline-block; margin-top:8px; padding-block:4px; font-size:.875rem; font-weight:600; color:#2B5BD1}
+
+/* Trabaja con nosotros */
+.work{display:grid; grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr); gap:clamp(36px, 6vw, 80px); align-items:start}
+@media (max-width:860px){ .work{grid-template-columns:minmax(0,1fr)} }
+.work-copy{min-width:0}
+.role{margin-top:30px; padding:22px 24px 24px; display:grid; gap:12px; justify-items:start; background:var(--bg); border-radius:4px;
+  box-shadow:0 1px 0 rgba(13,13,60,.06), 0 18px 32px -24px rgba(13,13,60,.5)}
+.role-tag{display:inline-flex; align-items:center; gap:8px; font-size:.6875rem; font-weight:700; letter-spacing:.1em; text-transform:uppercase; padding:5px 12px; border-radius:999px; background:var(--gold); color:#0D0D3C}
+.role-tag::before{content:""; width:7px; height:7px; border-radius:50%; background:#0D0D3C}
+.role h3{font-family:var(--f-display); font-weight:400; font-size:clamp(1.5rem, 1.2vw + 1.1rem, 1.875rem); line-height:1.1}
+.role p{color:var(--ink-soft)}
+.role ul{list-style:none; margin:0; padding:0; display:grid; gap:8px}
+.role li{position:relative; padding-left:26px; font-weight:500}
+.role li::before{content:""; position:absolute; left:0; top:.28em; width:16px; height:16px; background:var(--blue);
+  clip-path:path('M8 0C8.6 4.8 11.2 7.4 16 8C11.2 8.6 8.6 11.2 8 16C7.4 11.2 4.8 8.6 0 8C4.8 7.4 7.4 4.8 8 0Z')}
+.role li:nth-child(even)::before{background:var(--red)}
+.role .btn{margin-top:4px}
+.idea{margin-top:26px; padding-top:22px; border-top:1.5px dashed var(--line); display:grid; gap:8px; justify-items:start}
+.idea h3{font-family:var(--f-display); font-weight:400; font-size:var(--step-2); line-height:1.15}
+.idea p{color:var(--ink-soft); max-width:34em}
+.idea .btn{margin-top:6px}
+.work .cform{background:#F6F7FC}
+.work .cform .field input, .work .cform .field select, .work .cform .field textarea{background:#FFFFFF}
+#work-form, #work-done{scroll-margin-top:100px}
 
 /* Preguntas frecuentes */
 .faq{display:grid; grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr); gap:clamp(32px, 6vw, 80px); align-items:start}
@@ -544,7 +561,7 @@ h2{font-family:var(--f-display); font-weight:400; font-size:var(--step-3); line-
 
 /* Detalles de marca: destellos, trazos y puntos */
 .section{position:relative}
-#que-hacemos, #como-trabajamos, #herramientas, #nosotros, #preguntas{overflow:hidden; overflow:clip}
+#que-hacemos, #como-trabajamos, #herramientas, #nosotros, #trabaja-con-nosotros, #preguntas{overflow:hidden; overflow:clip}
 #que-hacemos::before{content:""; position:absolute; left:max(16px, 3vw); top:56px; width:60px; height:60px; background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 60 60'%3E%3Cg fill='%23F9B438'%3E%3Ccircle cx='6' cy='6' r='3'/%3E%3Ccircle cx='30' cy='6' r='3'/%3E%3Ccircle cx='54' cy='6' r='3'/%3E%3Ccircle cx='6' cy='30' r='3'/%3E%3Ccircle cx='30' cy='30' r='3'/%3E%3Ccircle cx='54' cy='30' r='3'/%3E%3Ccircle cx='6' cy='54' r='3'/%3E%3Ccircle cx='30' cy='54' r='3'/%3E%3Ccircle cx='54' cy='54' r='3'/%3E%3C/g%3E%3C/svg%3E") center / contain no-repeat; opacity:.55; pointer-events:none}
 #que-hacemos .services::before{content:""; position:absolute; right:-18px; top:-34px; width:70px; height:56px; background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 80 64'%3E%3Cpath transform='translate(4 18) scale(1.5)' d='M12 0C12.9 7.2 16.8 11.1 24 12C16.8 12.9 12.9 16.8 12 24C11.1 16.8 7.2 12.9 0 12C7.2 11.1 11.1 7.2 12 0Z' fill='%23F9B438'/%3E%3Cpath transform='translate(46 4) scale(.75)' d='M12 0C12.9 7.2 16.8 11.1 24 12C16.8 12.9 12.9 16.8 12 24C11.1 16.8 7.2 12.9 0 12C7.2 11.1 11.1 7.2 12 0Z' fill='%23ED3E5C'/%3E%3Ccircle cx='64' cy='46' r='4' fill='%23528CFF'/%3E%3C/svg%3E") center / contain no-repeat; z-index:1; pointer-events:none}
 #que-hacemos .services{position:relative}
@@ -825,6 +842,7 @@ h2{font-family:var(--f-display); font-weight:400; font-size:var(--step-3); line-
         <li><a href="/#como-trabajamos" data-i18n="nav2">Cómo trabajamos</a></li>
         <li><a href="/#herramientas" data-i18n="nav3">Herramientas</a></li>
         <li><a href="/#nosotros" data-i18n="abK">Quiénes somos</a></li>
+        <li><a href="/#trabaja-con-nosotros" data-i18n="wkK">Trabaja con nosotros</a></li>
         <li><a href="/que-es-learning-experience-design/" data-i18n="res1s">Qué es LXD</a></li>
         <li><a href="/#preguntas" data-i18n="nav4">Preguntas</a></li>
         <li><a href="#contacto" data-i18n="k5n">Contacto</a></li>
@@ -921,7 +939,7 @@ h2{font-family:var(--f-display); font-weight:400; font-size:var(--step-3); line-
     </div>
     <div class="foot-col">
       <span class="foot-label" data-i18n="resLbl">Recursos</span>
-      <p><a href="/que-es-learning-experience-design/" data-i18n="res1">Qué es Learning Experience Design</a><br><a href="/session-design-canvas/" data-i18n="res2">Cómo usar el Session Design Canvas</a><br><a href="/#nosotros" data-i18n="abK">Quiénes somos</a></p>
+      <p><a href="/que-es-learning-experience-design/" data-i18n="res1">Qué es Learning Experience Design</a><br><a href="/session-design-canvas/" data-i18n="res2">Cómo usar el Session Design Canvas</a><br><a href="/#nosotros" data-i18n="abK">Quiénes somos</a><br><a href="/#trabaja-con-nosotros" data-i18n="wkK">Trabaja con nosotros</a></p>
     </div>
     <div class="foot-col">
       <span class="foot-label" data-i18n="addrLbl">Dirección</span>
@@ -948,8 +966,24 @@ h2{font-family:var(--f-display); font-weight:400; font-size:var(--step-3); line-
 </footer>
 <script>document.getElementById('yr').textContent = new Date().getFullYear();</script>
 
+<nav class="mbar" id="mbar" aria-label="Acciones rápidas" hidden>
+  <a class="btn btn-gold" href="/?servicio=disenar#contacto" data-i18n="navCta">Conversemos</a>
+  <a class="mbar-icon" href="mailto:info@courseworq.com" aria-label="info@courseworq.com"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></svg></a>
+  <a class="mbar-icon" href="tel:+18187406515" aria-label="+1 818 740 6515"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 3.5 9 3l1.6 4.2-2 1.4a12 12 0 0 0 6.8 6.8l1.4-2L21 15l-.5 2.4A2.5 2.5 0 0 1 18 19.5 15.5 15.5 0 0 1 4.5 6a2.5 2.5 0 0 1 2.1-2.5z"/></svg></a>
+</nav>
+
 <script>
 document.querySelectorAll('.lang a').forEach(function(a){ a.addEventListener('click', function(){ try { localStorage.setItem('cwq-lang', a.getAttribute('data-lang')); } catch (e) {} }); });
+/* Barra fija en móvil: aparece al pasar el encabezado y se esconde al llegar a contacto */
+(function(){
+  var bar = document.getElementById('mbar'), hero = document.querySelector('.svc-hero'), end = document.getElementById('contacto');
+  if (!bar || !hero || !('IntersectionObserver' in window)) return;
+  var heroVis = true, endVis = false;
+  bar.hidden = false;
+  function upd(){ bar.classList.toggle('show', !heroVis && !endVis); }
+  new IntersectionObserver(function(es){ heroVis = es[0].isIntersecting; upd(); }).observe(hero);
+  if (end) new IntersectionObserver(function(es){ endVis = es[0].isIntersecting; upd(); }).observe(end);
+})();
 </script>
 
 </body>

@@ -403,7 +403,6 @@ h2{font-family:var(--f-display); font-weight:400; font-size:var(--step-3); line-
 .about{display:grid; grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr); gap:clamp(36px, 6vw, 80px); align-items:center}
 @media (max-width:860px){ .about{grid-template-columns:minmax(0,1fr)} }
 .about-copy{min-width:0}
-.about-p{color:var(--ink-soft); max-width:38em; margin-top:14px}
 .about-facts{list-style:none; margin:30px 0 0; padding:0; display:grid; grid-template-columns:repeat(3, minmax(0,1fr)); gap:18px}
 .about-facts li{display:grid; gap:4px; align-content:start; padding-top:12px; border-top:3px solid var(--c); min-width:0}
 .about-facts li:nth-child(1){--c:var(--blue)} .about-facts li:nth-child(2){--c:var(--gold)} .about-facts li:nth-child(3){--c:var(--red)}
@@ -418,12 +417,30 @@ h2{font-family:var(--f-display); font-weight:400; font-size:var(--step-3); line-
 .about-art::before{content:""; position:absolute; inset:0; z-index:-1; background:var(--blob-blue); border-radius:52% 48% 44% 56% / 46% 56% 44% 54%; transform:rotate(-5deg)}
 .about-art::after{content:""; position:absolute; z-index:-1; width:9%; aspect-ratio:1; border-radius:50%; background:var(--gold); right:2%; top:4%}
 .about-art img{display:block; width:100%; height:auto}
-.proof{display:grid; grid-template-columns:88px minmax(0,1fr); gap:16px; align-items:center; width:100%; max-width:400px; padding:18px 18px 16px; background:var(--paper); color:#0D0D3C; border-radius:3px; box-shadow:var(--shadow); transform:rotate(-1deg)}
-.proof img{width:88px; height:auto; display:block}
-.proof-k{font-size:.6875rem; font-weight:600; letter-spacing:.1em; text-transform:uppercase; color:#2B5BD1}
-.proof-t{font-weight:600; line-height:1.3; margin-top:4px}
-.proof-d{font-size:.8125rem; color:#4B4D72; margin-top:2px}
-.proof a{display:inline-block; margin-top:8px; padding-block:4px; font-size:.875rem; font-weight:600; color:#2B5BD1}
+
+/* Trabaja con nosotros */
+.work{display:grid; grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr); gap:clamp(36px, 6vw, 80px); align-items:start}
+@media (max-width:860px){ .work{grid-template-columns:minmax(0,1fr)} }
+.work-copy{min-width:0}
+.role{margin-top:30px; padding:22px 24px 24px; display:grid; gap:12px; justify-items:start; background:var(--bg); border-radius:4px;
+  box-shadow:0 1px 0 rgba(13,13,60,.06), 0 18px 32px -24px rgba(13,13,60,.5)}
+.role-tag{display:inline-flex; align-items:center; gap:8px; font-size:.6875rem; font-weight:700; letter-spacing:.1em; text-transform:uppercase; padding:5px 12px; border-radius:999px; background:var(--gold); color:#0D0D3C}
+.role-tag::before{content:""; width:7px; height:7px; border-radius:50%; background:#0D0D3C}
+.role h3{font-family:var(--f-display); font-weight:400; font-size:clamp(1.5rem, 1.2vw + 1.1rem, 1.875rem); line-height:1.1}
+.role p{color:var(--ink-soft)}
+.role ul{list-style:none; margin:0; padding:0; display:grid; gap:8px}
+.role li{position:relative; padding-left:26px; font-weight:500}
+.role li::before{content:""; position:absolute; left:0; top:.28em; width:16px; height:16px; background:var(--blue);
+  clip-path:path('M8 0C8.6 4.8 11.2 7.4 16 8C11.2 8.6 8.6 11.2 8 16C7.4 11.2 4.8 8.6 0 8C4.8 7.4 7.4 4.8 8 0Z')}
+.role li:nth-child(even)::before{background:var(--red)}
+.role .btn{margin-top:4px}
+.idea{margin-top:26px; padding-top:22px; border-top:1.5px dashed var(--line); display:grid; gap:8px; justify-items:start}
+.idea h3{font-family:var(--f-display); font-weight:400; font-size:var(--step-2); line-height:1.15}
+.idea p{color:var(--ink-soft); max-width:34em}
+.idea .btn{margin-top:6px}
+.work .cform{background:#F6F7FC}
+.work .cform .field input, .work .cform .field select, .work .cform .field textarea{background:#FFFFFF}
+#work-form, #work-done{scroll-margin-top:100px}
 
 /* Preguntas frecuentes */
 .faq{display:grid; grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr); gap:clamp(32px, 6vw, 80px); align-items:start}
@@ -544,7 +561,7 @@ h2{font-family:var(--f-display); font-weight:400; font-size:var(--step-3); line-
 
 /* Detalles de marca: destellos, trazos y puntos */
 .section{position:relative}
-#que-hacemos, #como-trabajamos, #herramientas, #nosotros, #preguntas{overflow:hidden; overflow:clip}
+#que-hacemos, #como-trabajamos, #herramientas, #nosotros, #trabaja-con-nosotros, #preguntas{overflow:hidden; overflow:clip}
 #que-hacemos::before{content:""; position:absolute; left:max(16px, 3vw); top:56px; width:60px; height:60px; background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 60 60'%3E%3Cg fill='%23F9B438'%3E%3Ccircle cx='6' cy='6' r='3'/%3E%3Ccircle cx='30' cy='6' r='3'/%3E%3Ccircle cx='54' cy='6' r='3'/%3E%3Ccircle cx='6' cy='30' r='3'/%3E%3Ccircle cx='30' cy='30' r='3'/%3E%3Ccircle cx='54' cy='30' r='3'/%3E%3Ccircle cx='6' cy='54' r='3'/%3E%3Ccircle cx='30' cy='54' r='3'/%3E%3Ccircle cx='54' cy='54' r='3'/%3E%3C/g%3E%3C/svg%3E") center / contain no-repeat; opacity:.55; pointer-events:none}
 #que-hacemos .services::before{content:""; position:absolute; right:-18px; top:-34px; width:70px; height:56px; background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 80 64'%3E%3Cpath transform='translate(4 18) scale(1.5)' d='M12 0C12.9 7.2 16.8 11.1 24 12C16.8 12.9 12.9 16.8 12 24C11.1 16.8 7.2 12.9 0 12C7.2 11.1 11.1 7.2 12 0Z' fill='%23F9B438'/%3E%3Cpath transform='translate(46 4) scale(.75)' d='M12 0C12.9 7.2 16.8 11.1 24 12C16.8 12.9 12.9 16.8 12 24C11.1 16.8 7.2 12.9 0 12C7.2 11.1 11.1 7.2 12 0Z' fill='%23ED3E5C'/%3E%3Ccircle cx='64' cy='46' r='4' fill='%23528CFF'/%3E%3C/svg%3E") center / contain no-repeat; z-index:1; pointer-events:none}
 #que-hacemos .services{position:relative}
@@ -644,7 +661,7 @@ h2{font-family:var(--f-display); font-weight:400; font-size:var(--step-3); line-
 .tools-hint i.on{background:var(--accent); width:18px; border-radius:4px}
 @media (prefers-reduced-motion: reduce){ .mbar{transition:none} }
 </style>
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://courseworq.com/#org", "name": "Courseworq", "legalName": "Courseworq, LLC", "url": "https://courseworq.com/", "logo": "https://courseworq.com/logo.svg", "image": "https://courseworq.com/og/inicio-es.png", "founder": {"@type": "Person", "name": "Ricardo Rottmann-Ordoñez", "jobTitle": "Learning Experience Designer"}, "slogan": "Curiosity crafted", "description": "Comunidad de Learning Experience Design. Ayudamos a trainers y facilitadores a diseñar sesiones, talleres y programas que se sienten, se viven y se recuerdan.", "email": "info@courseworq.com", "telephone": "+1-818-740-6515", "address": {"@type": "PostalAddress", "streetAddress": "131 Continental Dr Suite 305", "addressLocality": "Newark", "addressRegion": "DE", "postalCode": "19713", "addressCountry": "US"}, "areaServed": ["Latin America", "Central America", "United States", "Brazil"], "knowsAbout": ["Learning Experience Design", "Instructional design", "Facilitation", "Training design", "Agile training"], "sameAs": ["https://www.linkedin.com/company/courseworq/", "https://www.instagram.com/courseworq.lxd/"]}, {"@type": "WebSite", "@id": "https://courseworq.com/#website", "url": "https://courseworq.com/", "name": "Courseworq", "inLanguage": ["es", "en", "pt-BR"], "publisher": {"@id": "https://courseworq.com/#org"}}, {"@type": "WebPage", "@id": "https://courseworq.com/#page", "url": "https://courseworq.com/", "name": "Courseworq · Diseño de experiencias de aprendizaje (LXD)", "description": "Comunidad de Learning Experience Design. Ayudamos a trainers y facilitadores a diseñar sesiones, talleres y programas que se sienten, se viven y se recuerdan.", "inLanguage": "es", "isPartOf": {"@id": "https://courseworq.com/#website"}, "about": {"@id": "https://courseworq.com/#org"}}, {"@type": "FAQPage", "@id": "https://courseworq.com/#preguntas", "inLanguage": "es", "mainEntity": [{"@type": "Question", "name": "¿Qué es Learning Experience Design (LXD)?", "acceptedAnswer": {"@type": "Answer", "text": "Es la disciplina de diseñar experiencias de aprendizaje centradas en quien aprende. Combina diseño instruccional, facilitación y diseño de experiencias para que una sesión no solo transmita contenido, sino que logre un cambio concreto en lo que las personas saben, hacen o deciden. Lee más en nuestra guía: qué es Learning Experience Design."}}, {"@type": "Question", "name": "¿En qué se diferencia del diseño instruccional?", "acceptedAnswer": {"@type": "Answer", "text": "El diseño instruccional se enfoca en ordenar el contenido y los objetivos. El LXD parte de ahí, pero pone en el centro a la persona: su contexto, lo que ya trae, cómo vive la sesión y qué momentos va a recordar. Por eso cuidamos el ritmo y los momentos clave tanto como el contenido."}}, {"@type": "Question", "name": "¿Con quién trabaja Courseworq?", "acceptedAnswer": {"@type": "Answer", "text": "Con trainers, capacitadores y facilitadores, equipos de L&D y talento, Agile Coaches y Scrum Masters, y organizadores de conferencias y comunidades. En general, con cualquier persona que necesite convertir lo que sabe en una experiencia de la que otras personas aprendan."}}, {"@type": "Question", "name": "¿Diseñan sesiones presenciales o en línea?", "acceptedAnswer": {"@type": "Answer", "text": "Las dos. Diseñamos sesiones, talleres y programas para el salón, en línea o híbridos, y adaptamos las actividades, los tiempos y los materiales a cada formato."}}, {"@type": "Question", "name": "¿Qué es el Session Design Canvas?", "acceptedAnswer": {"@type": "Answer", "text": "Es nuestra herramienta para diseñar una sesión en una sola hoja A3: convierte una idea de charla en una estructura clara, desde la promesa hasta los objetivos de aprendizaje. Puedes descargarlo gratis en la sección de Herramientas y ver cómo usarlo paso a paso."}}, {"@type": "Question", "name": "¿Cómo empiezo un proyecto con Courseworq?", "acceptedAnswer": {"@type": "Answer", "text": "Escríbenos desde el formulario de contacto o a info@courseworq.com y cuéntanos qué sesión, taller o programa tienes en mente, para quién es y para cuándo. Empezamos con una conversación sobre el propósito y lo que quieres que tus participantes se lleven."}}]}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://courseworq.com/#org", "name": "Courseworq", "legalName": "Courseworq, LLC", "url": "https://courseworq.com/", "logo": "https://courseworq.com/logo.svg", "image": "https://courseworq.com/og/inicio-es.png", "slogan": "Curiosity crafted", "description": "Comunidad de Learning Experience Design. Ayudamos a trainers y facilitadores a diseñar sesiones, talleres y programas que se sienten, se viven y se recuerdan.", "email": "info@courseworq.com", "telephone": "+1-818-740-6515", "address": {"@type": "PostalAddress", "streetAddress": "131 Continental Dr Suite 305", "addressLocality": "Newark", "addressRegion": "DE", "postalCode": "19713", "addressCountry": "US"}, "areaServed": ["Latin America", "Central America", "United States", "Brazil"], "knowsAbout": ["Learning Experience Design", "Instructional design", "Facilitation", "Training design", "Agile training"], "sameAs": ["https://www.linkedin.com/company/courseworq/", "https://www.instagram.com/courseworq.lxd/"]}, {"@type": "WebSite", "@id": "https://courseworq.com/#website", "url": "https://courseworq.com/", "name": "Courseworq", "inLanguage": ["es", "en", "pt-BR"], "publisher": {"@id": "https://courseworq.com/#org"}}, {"@type": "WebPage", "@id": "https://courseworq.com/#page", "url": "https://courseworq.com/", "name": "Courseworq · Diseño de experiencias de aprendizaje (LXD)", "description": "Comunidad de Learning Experience Design. Ayudamos a trainers y facilitadores a diseñar sesiones, talleres y programas que se sienten, se viven y se recuerdan.", "inLanguage": "es", "isPartOf": {"@id": "https://courseworq.com/#website"}, "about": {"@id": "https://courseworq.com/#org"}}, {"@type": "FAQPage", "@id": "https://courseworq.com/#preguntas", "inLanguage": "es", "mainEntity": [{"@type": "Question", "name": "¿Qué es Learning Experience Design (LXD)?", "acceptedAnswer": {"@type": "Answer", "text": "Es la disciplina de diseñar experiencias de aprendizaje centradas en quien aprende. Combina diseño instruccional, facilitación y diseño de experiencias para que una sesión no solo transmita contenido, sino que logre un cambio concreto en lo que las personas saben, hacen o deciden. Lee más en nuestra guía: qué es Learning Experience Design."}}, {"@type": "Question", "name": "¿En qué se diferencia del diseño instruccional?", "acceptedAnswer": {"@type": "Answer", "text": "El diseño instruccional se enfoca en ordenar el contenido y los objetivos. El LXD parte de ahí, pero pone en el centro a la persona: su contexto, lo que ya trae, cómo vive la sesión y qué momentos va a recordar. Por eso cuidamos el ritmo y los momentos clave tanto como el contenido."}}, {"@type": "Question", "name": "¿Con quién trabaja Courseworq?", "acceptedAnswer": {"@type": "Answer", "text": "Con trainers, capacitadores y facilitadores, equipos de L&D y talento, Agile Coaches y Scrum Masters, y organizadores de conferencias y comunidades. En general, con cualquier persona que necesite convertir lo que sabe en una experiencia de la que otras personas aprendan."}}, {"@type": "Question", "name": "¿Diseñan sesiones presenciales o en línea?", "acceptedAnswer": {"@type": "Answer", "text": "Las dos. Diseñamos sesiones, talleres y programas para el salón, en línea o híbridos, y adaptamos las actividades, los tiempos y los materiales a cada formato."}}, {"@type": "Question", "name": "¿Qué es el Session Design Canvas?", "acceptedAnswer": {"@type": "Answer", "text": "Es nuestra herramienta para diseñar una sesión en una sola hoja A3: convierte una idea de charla en una estructura clara, desde la promesa hasta los objetivos de aprendizaje. Puedes descargarlo gratis en la sección de Herramientas y ver cómo usarlo paso a paso."}}, {"@type": "Question", "name": "¿Cómo empiezo un proyecto con Courseworq?", "acceptedAnswer": {"@type": "Answer", "text": "Escríbenos desde el formulario de contacto o a info@courseworq.com y cuéntanos qué sesión, taller o programa tienes en mente, para quién es y para cuándo. Empezamos con una conversación sobre el propósito y lo que quieres que tus participantes se lleven."}}]}]}</script>
 </head>
 <body>
 
@@ -692,6 +709,7 @@ h2{font-family:var(--f-display); font-weight:400; font-size:var(--step-3); line-
         <li><a href="#como-trabajamos" data-i18n="nav2">Cómo trabajamos</a></li>
         <li><a href="#herramientas" data-i18n="nav3">Herramientas</a></li>
         <li><a href="#nosotros" data-i18n="abK">Quiénes somos</a></li>
+        <li><a href="#trabaja-con-nosotros" data-i18n="wkK">Trabaja con nosotros</a></li>
         <li><a href="/que-es-learning-experience-design/" data-i18n="res1s">Qué es LXD</a></li>
         <li><a href="#preguntas" data-i18n="nav4">Preguntas</a></li>
         <li><a href="#contacto" data-i18n="k5n">Contacto</a></li>
@@ -910,7 +928,6 @@ h2{font-family:var(--f-display); font-weight:400; font-size:var(--step-3); line-
         <p class="kicker" data-i18n="abK">Quiénes somos</p>
         <h2 data-i18n="abH">Una comunidad para quienes se atreven a enseñar diferente.</h2>
         <p class="section-lede" data-i18n="abP1">Somos un equipo de Learning Experience Designers y diseñadores gráficos convencidos de que una sesión merece el mismo cuidado de diseño que cualquier buen producto. Trabajamos contigo, no en tu lugar: tú pones el conocimiento y juntos lo convertimos en experiencia.</p>
-        <p class="about-p" data-i18n="abP2">Courseworq fue cofundada por Ricardo Rottmann-Ordoñez, Learning Experience Designer, speaker internacional y director del Regional Scrum Gathering Centroamérica.</p>
         <ul class="about-facts">
           <li><b data-i18n="abF1t">Tres idiomas</b><span data-i18n="abF1">Trabajamos en español, inglés y portugués.</span></li>
           <li><b data-i18n="abF2t">Cualquier formato</b><span data-i18n="abF2">Presencial, en línea o híbrido.</span></li>
@@ -924,14 +941,54 @@ h2{font-family:var(--f-display); font-weight:400; font-size:var(--step-3); line-
       </div>
       <div class="about-side">
         <div class="about-art"><img src="/ilustraciones/equipo.svg" alt="" width="384" height="237" loading="lazy"></div>
-        <div class="proof taped one">
-          <img src="/ilustraciones/rsgca26.svg" alt="Regional Scrum Gathering Central America 2026" width="88" height="72" loading="lazy">
-          <div>
-            <p class="proof-k" data-i18n="pfK">Orgullosos patrocinadores</p>
-            <p class="proof-t" data-i18n="pfT">Regional Scrum Gathering Centroamérica 2026</p>
-            <p class="proof-d" data-i18n="pfD">Antigua Guatemala · 4 al 6 de noviembre de 2026</p>
-            <a href="https://2026.rsgcentralamerica.com/" target="_blank" rel="noopener" data-i18n="pfCta">Ver el evento</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Trabaja con nosotros -->
+  <section class="section section-alt" id="trabaja-con-nosotros">
+    <div class="wrap work">
+      <div class="work-copy">
+        <p class="kicker" data-i18n="wkK">Trabaja con nosotros</p>
+        <h2 data-i18n="wkH">Hay un lugar abierto en el equipo.</h2>
+        <p class="section-lede" data-i18n="wkP">Por ahora buscamos un solo perfil. Y si lo tuyo es otra cosa, también queremos escuchar tu idea.</p>
+        <article class="role">
+          <span class="role-tag" data-i18n="wkTag">Vacante abierta</span>
+          <h3>Product Ecosystem Specialist</h3>
+          <p data-i18n="wkRoleP">Somos partners de varios productos digitales y buscamos a quien haga crecer ese ecosistema: que los dé a conocer, los venda y nos ayude a integrarlos en las experiencias de aprendizaje que diseñamos.</p>
+          <ul>
+            <li data-i18n="wkR1">Vender y dar a conocer los productos de nuestros partners.</li>
+            <li data-i18n="wkR2">Integrarlos a nuestro Learning Experience Design.</li>
+          </ul>
+          <a class="btn btn-primary btn-sm" href="#work-form" data-kind="rol" data-i18n="wkApply">Quiero postularme</a>
+        </article>
+        <div class="idea">
+          <h3 data-i18n="wkIdeaT">¿Tienes una idea?</h3>
+          <p data-i18n="wkIdeaP">Un proyecto, una alianza o una forma de colaborar que no está aquí. Cuéntanosla.</p>
+          <a class="btn btn-ghost btn-sm" href="#work-form" data-kind="idea" data-i18n="wkIdeaBtn">Compartir mi idea</a>
+        </div>
+      </div>
+      <div>
+        <form class="cform taped blue" id="work-form" novalidate>
+          <p class="cform-title" data-i18n="wfT">Cuéntanos de ti</p>
+          <div class="field"><label for="wf-kind" data-i18n="wfKind">¿Qué te trae por aquí?</label>
+            <select id="wf-kind" name="kind">
+              <option value="rol" data-i18n="wfOpt1">Postularme a la vacante</option>
+              <option value="idea" data-i18n="wfOpt2">Compartir una idea</option>
+            </select>
           </div>
+          <div class="field"><label for="wf-name" data-i18n="cfName">Tu nombre</label><input id="wf-name" name="name" type="text" autocomplete="name" required></div>
+          <div class="field"><label for="wf-email" data-i18n="cfEmail">Tu correo</label><input id="wf-email" name="email" type="email" autocomplete="email" required></div>
+          <div class="field"><label for="wf-link" data-i18n="wfLink">Tu LinkedIn o portafolio (opcional)</label><input id="wf-link" name="link" type="url" autocomplete="url" inputmode="url"></div>
+          <div class="field"><label for="wf-msg" data-i18n="wfMsg">Cuéntanos</label><textarea id="wf-msg" name="message" rows="4" required></textarea></div>
+          <input id="wf-honey" name="_honey" type="text" class="sr-only" tabindex="-1" autocomplete="off" aria-hidden="true">
+          <button class="btn" id="wf-btn" type="submit" data-i18n="wfSend">Enviar</button>
+          <p class="cform-error" id="wf-error" aria-live="polite"></p>
+          <p class="cform-note" data-i18n-html="wfNote">Usamos tus datos solo para evaluar tu mensaje y responderte. <a href="/privacidad.html">Política de privacidad</a>.</p>
+        </form>
+        <div class="cform cform-done taped blue" id="work-done" tabindex="-1" hidden>
+          <p class="cform-title" data-i18n="wfThanksT">¡Gracias! Lo recibimos.</p>
+          <p data-i18n="wfThanksP">Lo leeremos con calma. Si hay un siguiente paso, te escribimos al correo que nos dejaste.</p>
         </div>
       </div>
     </div>
@@ -946,7 +1003,7 @@ h2{font-family:var(--f-display); font-weight:400; font-size:var(--step-3); line-
           <p class="soon-head"><span class="soon-tag" data-i18n="prodTag">Próximamente</span><span class="soon-title" data-i18n="prodTitle">Productos</span></p>
           <p class="soon-text" data-i18n="prodText">Somos partners de varios productos digitales y pronto podrás conocerlos aquí. Mientras tanto, pídenos información.</p>
         </div>
-        <a class="btn btn-primary btn-sm" id="prod-link" href="mailto:info@courseworq.com?subject=Informaci%C3%B3n%20sobre%20productos" data-i18n="prodBtn">Pedir información</a>
+        <a class="btn btn-primary btn-sm" href="#contacto" data-topic="productos" data-i18n="prodBtn">Pedir información</a>
       </div>
     </div>
   </section>
@@ -1025,6 +1082,7 @@ h2{font-family:var(--f-display); font-weight:400; font-size:var(--step-3); line-
               <option value="disenar" data-i18n="s1t">Diseño de sesiones y programas</option>
               <option value="materiales" data-i18n="s2t">Materiales de facilitación</option>
               <option value="acompanamiento" data-i18n="s3t">Acompañamiento a facilitadores</option>
+              <option value="productos" data-i18n="cfProd">Productos digitales</option>
               <option value="otro" data-i18n="cfOther">Otra cosa</option>
             </select>
           </div>
@@ -1055,7 +1113,7 @@ h2{font-family:var(--f-display); font-weight:400; font-size:var(--step-3); line-
     </div>
     <div class="foot-col">
       <span class="foot-label" data-i18n="resLbl">Recursos</span>
-      <p><a href="/que-es-learning-experience-design/" data-i18n="res1">Qué es Learning Experience Design</a><br><a href="/session-design-canvas/" data-i18n="res2">Cómo usar el Session Design Canvas</a><br><a href="#nosotros" data-i18n="abK">Quiénes somos</a></p>
+      <p><a href="/que-es-learning-experience-design/" data-i18n="res1">Qué es Learning Experience Design</a><br><a href="/session-design-canvas/" data-i18n="res2">Cómo usar el Session Design Canvas</a><br><a href="#nosotros" data-i18n="abK">Quiénes somos</a><br><a href="#trabaja-con-nosotros" data-i18n="wkK">Trabaja con nosotros</a></p>
     </div>
     <div class="foot-col">
       <span class="foot-label" data-i18n="addrLbl">Dirección</span>
@@ -1107,12 +1165,21 @@ h2{font-family:var(--f-display); font-weight:400; font-size:var(--step-3); line-
     t1How:'How to use it, step by step',
     abK:'About us', abH:'A community for people who dare to teach differently.',
     abP1:"We're a team of Learning Experience Designers and graphic designers who believe a session deserves the same design care as any good product. We work with you, not instead of you: you bring the knowledge, and together we turn it into an experience.",
-    abP2:'Courseworq was co-founded by Ricardo Rottmann-Ordoñez, Learning Experience Designer, international speaker and director of the Regional Scrum Gathering Central America.',
     abF1t:'Three languages', abF1:'We work in Spanish, English and Portuguese.',
     abF2t:'Any format', abF2:'In person, online or hybrid.',
     abF3t:'In-house graphic design', abF3:'Your materials arrive ready to use.',
-    abJoin:'Join the community:',
-    pfK:'Proud sponsors', pfT:'Regional Scrum Gathering Central America 2026', pfD:'Antigua Guatemala · November 4–6, 2026', pfCta:'See the event',
+    abJoin:'Join the community:', cfProd:'Digital products',
+    wkK:'Work with us', wkH:"There's an open spot on the team.",
+    wkP:"Right now we're looking for a single role. And if your thing is something else, we'd still love to hear your idea.",
+    wkTag:'Open role',
+    wkRoleP:"We partner with several digital products, and we're looking for someone to grow that ecosystem: get the word out, sell them, and help us weave them into the learning experiences we design.",
+    wkR1:"Sell and promote our partners' products.", wkR2:'Integrate them into our Learning Experience Design.',
+    wkApply:'I want to apply', wkIdeaT:'Have an idea?',
+    wkIdeaP:"A project, a partnership or a way to collaborate that isn't listed here. Tell us about it.", wkIdeaBtn:'Share my idea',
+    wfT:'Tell us about you', wfKind:'What brings you here?', wfOpt1:'Apply for the open role', wfOpt2:'Share an idea',
+    wfLink:'Your LinkedIn or portfolio (optional)', wfMsg:'Tell us more', wfSend:'Send',
+    wfNote:'We only use your details to review your message and reply to you. <a href="/privacidad.html">Privacy policy</a>.',
+    wfThanksT:'Thank you! We got it.', wfThanksP:"We'll read it carefully. If there's a next step, we'll write to the email you left us.",
     cfT:'Write to us right here', cfName:'Your name', cfEmail:'Your email', cfTopic:'What are you interested in?', cfOther:'Something else',
     cfMsg:'Tell us a bit about it', cfSend:'Send message',
     cfNote:'We only use your details to reply to you. <a href="/privacidad.html">Privacy policy</a>.',
@@ -1191,12 +1258,21 @@ h2{font-family:var(--f-display); font-weight:400; font-size:var(--step-3); line-
     t1How:'Como usar, passo a passo',
     abK:'Quem somos', abH:'Uma comunidade para quem se atreve a ensinar diferente.',
     abP1:'Somos um time de Learning Experience Designers e designers gráficos que acredita que uma sessão merece o mesmo cuidado de design que qualquer bom produto. Trabalhamos com você, não no seu lugar: você traz o conhecimento e juntos o transformamos em experiência.',
-    abP2:'A Courseworq foi cofundada por Ricardo Rottmann-Ordoñez, Learning Experience Designer, palestrante internacional e diretor do Regional Scrum Gathering Central America.',
     abF1t:'Três idiomas', abF1:'Trabalhamos em espanhol, inglês e português.',
     abF2t:'Qualquer formato', abF2:'Presencial, online ou híbrido.',
     abF3t:'Design gráfico interno', abF3:'Seus materiais chegam prontos para usar.',
-    abJoin:'Junte-se à comunidade:',
-    pfK:'Patrocinadores orgulhosos', pfT:'Regional Scrum Gathering Central America 2026', pfD:'Antigua Guatemala · 4 a 6 de novembro de 2026', pfCta:'Ver o evento',
+    abJoin:'Junte-se à comunidade:', cfProd:'Produtos digitais',
+    wkK:'Trabalhe conosco', wkH:'Há uma vaga aberta no time.',
+    wkP:'Por enquanto buscamos um único perfil. E, se a sua praia é outra, também queremos ouvir sua ideia.',
+    wkTag:'Vaga aberta',
+    wkRoleP:'Somos parceiros de vários produtos digitais e buscamos alguém para fazer esse ecossistema crescer: divulgar, vender e nos ajudar a integrá-los às experiências de aprendizagem que desenhamos.',
+    wkR1:'Vender e divulgar os produtos dos nossos parceiros.', wkR2:'Integrá-los ao nosso Learning Experience Design.',
+    wkApply:'Quero me candidatar', wkIdeaT:'Tem uma ideia?',
+    wkIdeaP:'Um projeto, uma parceria ou uma forma de colaborar que não está aqui. Conte para nós.', wkIdeaBtn:'Compartilhar minha ideia',
+    wfT:'Fale sobre você', wfKind:'O que traz você aqui?', wfOpt1:'Candidatar-me à vaga', wfOpt2:'Compartilhar uma ideia',
+    wfLink:'Seu LinkedIn ou portfólio (opcional)', wfMsg:'Conte mais', wfSend:'Enviar',
+    wfNote:'Usamos seus dados apenas para avaliar sua mensagem e responder você. <a href="/privacidad.html">Política de privacidade</a>.',
+    wfThanksT:'Obrigado! Recebemos.', wfThanksP:'Vamos ler com calma. Se houver um próximo passo, escrevemos para o e-mail que você deixou.',
     cfT:'Escreva para nós aqui mesmo', cfName:'Seu nome', cfEmail:'Seu e-mail', cfTopic:'O que te interessa?', cfOther:'Outra coisa',
     cfMsg:'Conte um pouco para nós', cfSend:'Enviar mensagem',
     cfNote:'Usamos seus dados apenas para responder você. <a href="/privacidad.html">Política de privacidade</a>.',
@@ -1270,7 +1346,6 @@ h2{font-family:var(--f-display); font-weight:400; font-size:var(--step-3); line-
   var address = 'info@courseworq.com';
   var current = 'es';
   var mailLink = document.getElementById('mail-link');
-  var prodLink = document.getElementById('prod-link');
   var status = document.getElementById('copy-status');
   var buttons = document.querySelectorAll('.lang a');
 
@@ -1284,11 +1359,11 @@ h2{font-family:var(--f-display); font-weight:400; font-size:var(--step-3); line-
     document.documentElement.lang = current === 'pt' ? 'pt-BR' : current;
     buttons.forEach(function(b){ if (b.getAttribute('data-lang') === current) b.setAttribute('aria-current', 'true'); else b.removeAttribute('aria-current'); });
     mailLink.href = 'mailto:' + address + '?subject=' + encodeURIComponent(t('subject'));
-    prodLink.href = 'mailto:' + address + '?subject=' + encodeURIComponent(t('prodSubject'));
     document.getElementById('lead-email').placeholder = t('leadPh');
     document.getElementById('lead-thumb').alt = t('leadAlt');
     document.getElementById('lead-error').textContent = '';
     document.getElementById('cf-error').textContent = '';
+    document.getElementById('wf-error').textContent = '';
     status.textContent = '';
     if (save) { try { localStorage.setItem('cwq-lang', current); } catch (e) {} }
   }
@@ -1386,20 +1461,62 @@ h2{font-family:var(--f-display); font-weight:400; font-size:var(--step-3); line-
     } catch (err) { fail(); }
   });
 
+  // Enlaces que dejan elegido el tema del formulario de contacto
+  document.querySelectorAll('[data-topic]').forEach(function(a){
+    a.addEventListener('click', function(){ cfTopic.value = a.getAttribute('data-topic'); });
+  });
+
+  // Trabaja con nosotros: postulación o idea, también vía FormSubmit
+  var wform = document.getElementById('work-form');
+  var wfErr = document.getElementById('wf-error');
+  var wfBtn = document.getElementById('wf-btn');
+  var wfDone = document.getElementById('work-done');
+  var wfKind = document.getElementById('wf-kind');
+  document.querySelectorAll('[data-kind]').forEach(function(a){
+    a.addEventListener('click', function(){ wfKind.value = a.getAttribute('data-kind'); });
+  });
+  wform.addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = document.getElementById('wf-name').value.trim();
+    var email = document.getElementById('wf-email').value.trim();
+    var msg = document.getElementById('wf-msg').value.trim();
+    var okEmail = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
+    if (!name || !msg || !okEmail) {
+      wfErr.textContent = t('cfNeed');
+      document.getElementById(!name ? 'wf-name' : !okEmail ? 'wf-email' : 'wf-msg').focus();
+      return;
+    }
+    if (document.getElementById('wf-honey').value) return;
+    wfErr.textContent = ''; wfBtn.disabled = true;
+    function fail(){ wfBtn.disabled = false; wfErr.innerHTML = t('cfFail'); }
+    try {
+      fetch('https://formsubmit.co/ajax/info@courseworq.com', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+        body: JSON.stringify({ tipo: wfKind.options[wfKind.selectedIndex].text, nombre: name, email: email, enlace: document.getElementById('wf-link').value.trim(), mensaje: msg, idioma: current,
+          _subject: 'Trabaja con nosotros: ' + (wfKind.value === 'rol' ? 'Product Ecosystem Specialist' : 'idea'), _template: 'table' })
+      }).then(function(r){ return r.json(); }).then(function(d){
+        if (d && String(d.success) === 'true') { wform.hidden = true; wfDone.hidden = false; wfDone.focus(); }
+        else { fail(); }
+      }).catch(fail);
+    } catch (err) { fail(); }
+  });
+
   // Barra fija en móvil: aparece después del inicio y se esconde en contacto
   var mbar = document.getElementById('mbar');
   var heroEl = document.getElementById('inicio');
   var contactEl = document.getElementById('contacto');
   if ('IntersectionObserver' in window) {
-    var heroVis = true, contactVis = false;
+    var heroVis = true, contactVis = false, workVis = false;
     mbar.hidden = false;
     var upd = function(){
-      var on = !heroVis && !contactVis;
+      var on = !heroVis && !contactVis && !workVis;
       mbar.classList.toggle('show', on);
       document.body.classList.toggle('mbar-on', on && getComputedStyle(mbar).display !== 'none');
     };
     new IntersectionObserver(function(es){ heroVis = es[0].isIntersecting; upd(); }).observe(heroEl);
     new IntersectionObserver(function(es){ contactVis = es[0].isIntersecting; upd(); }).observe(contactEl);
+    new IntersectionObserver(function(es){ workVis = es[0].isIntersecting; upd(); }).observe(wform);
   }
   // Puntos del carrusel de herramientas
   var toolsEl = document.querySelector('.tools');
